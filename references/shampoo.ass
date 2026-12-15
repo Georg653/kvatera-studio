@@ -1,0 +1,164 @@
+[Script Info]
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Etude Noire,72,&H00FFFFFF,&HFFFFFF,&H90101218,&H70070710,-1,0,0,0,100,100,0,0,1,2,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 4,0:00:00.00,0:00:01.99,Title,,0,0,0,,{\an5\pos(354,853)\frz0\fs74\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Куда исчезает
+Dialogue: 4,0:00:00.20,0:00:01.99,Title,,0,0,0,,{\an5\pos(354,938)\frz0\fs101\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}шампунь?
+Dialogue: 1,0:00:02.60,0:00:03.42,Title,,0,0,0,,{\an7\pos(346,275)\bord0\shad0\1a&H00&\1c&HFFFFFF&\p1}m 0 0 l 39 0 39 5 0 5{\p0}
+Dialogue: 1,0:00:02.60,0:00:03.42,Title,,0,0,0,,{\an7\pos(346,275)\bord0\shad0\1a&H00&\1c&HFFFFFF&\p1}m 0 0 l 5 0 5 40 0 40{\p0}
+Dialogue: 1,0:00:02.60,0:00:03.42,Title,,0,0,0,,{\an7\pos(532,275)\bord0\shad0\1a&H00&\1c&HFFFFFF&\p1}m 0 0 l 39 0 39 5 0 5{\p0}
+Dialogue: 1,0:00:02.60,0:00:03.42,Title,,0,0,0,,{\an7\pos(571,275)\bord0\shad0\1a&H00&\1c&HFFFFFF&\p1}m 0 0 l 5 0 5 40 0 40{\p0}
+Dialogue: 1,0:00:02.60,0:00:03.42,Title,,0,0,0,,{\an7\pos(346,701)\bord0\shad0\1a&H00&\1c&HFFFFFF&\p1}m 0 0 l 39 0 39 5 0 5{\p0}
+Dialogue: 1,0:00:02.60,0:00:03.42,Title,,0,0,0,,{\an7\pos(346,666)\bord0\shad0\1a&H00&\1c&HFFFFFF&\p1}m 0 0 l 5 0 5 40 0 40{\p0}
+Dialogue: 1,0:00:02.60,0:00:03.42,Title,,0,0,0,,{\an7\pos(532,701)\bord0\shad0\1a&H00&\1c&HFFFFFF&\p1}m 0 0 l 39 0 39 5 0 5{\p0}
+Dialogue: 1,0:00:02.60,0:00:03.42,Title,,0,0,0,,{\an7\pos(571,666)\bord0\shad0\1a&H00&\1c&HFFFFFF&\p1}m 0 0 l 5 0 5 40 0 40{\p0}
+Dialogue: 4,0:00:03.78,0:00:04.65,Title,,0,0,0,,{\an5\pos(354,694)\frz0\fs64\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}заканчивается
+Dialogue: 4,0:00:04.66,0:00:05.65,Title,,0,0,0,,{\an5\pos(354,590)\frz0\fs68\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Подозрительно
+Dialogue: 4,0:00:05.17,0:00:05.85,Title,,0,0,0,,{\an5\pos(354,688)\frz0\fs94\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}быстро
+Dialogue: 1,0:00:03.44,0:00:05.64,Title,,0,0,0,,{\an7\pos(63,827)\bord0\shad0\1a&H0E&\1c&H100E10&\p1}m 0 0 l 580 0 580 142 0 142{\p0}
+Dialogue: 2,0:00:03.44,0:00:05.64,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H49484C&\p1}m 0 0 l 534 0 534 30 0 30{\p0}
+Dialogue: 4,0:00:03.44,0:00:05.64,Title,,0,0,0,,{\an5\pos(252,872)\frz0\fs47\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&}ШАМПУНЬ
+Dialogue: 3,0:00:03.44,0:00:03.66,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 534 0 534 30 0 30{\p0}
+Dialogue: 4,0:00:03.44,0:00:03.66,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&}100%
+Dialogue: 3,0:00:03.66,0:00:03.88,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 497 0 497 30 0 30{\p0}
+Dialogue: 4,0:00:03.66,0:00:03.88,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&}93%
+Dialogue: 3,0:00:03.88,0:00:04.10,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 465 0 465 30 0 30{\p0}
+Dialogue: 4,0:00:03.88,0:00:04.10,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&}87%
+Dialogue: 3,0:00:04.10,0:00:04.32,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 411 0 411 30 0 30{\p0}
+Dialogue: 4,0:00:04.10,0:00:04.32,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&}77%
+Dialogue: 3,0:00:04.32,0:00:04.54,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 294 0 294 30 0 30{\p0}
+Dialogue: 4,0:00:04.32,0:00:04.54,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&}55%
+Dialogue: 3,0:00:04.54,0:00:04.76,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 171 0 171 30 0 30{\p0}
+Dialogue: 4,0:00:04.54,0:00:04.76,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&}32%
+Dialogue: 3,0:00:04.76,0:00:04.98,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 91 0 91 30 0 30{\p0}
+Dialogue: 4,0:00:04.76,0:00:04.98,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&}17%
+Dialogue: 3,0:00:04.98,0:00:05.20,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H465AFF&\p1}m 0 0 l 37 0 37 30 0 30{\p0}
+Dialogue: 4,0:00:04.98,0:00:05.20,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H465AFF&}7%
+Dialogue: 3,0:00:05.20,0:00:05.42,Title,,0,0,0,,{\an7\pos(86,913)\bord0\shad0\1a&H00&\1c&H465AFF&\p1}m 0 0 l 5 0 5 30 0 30{\p0}
+Dialogue: 4,0:00:05.20,0:00:05.42,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H465AFF&}1%
+Dialogue: 4,0:00:05.42,0:00:05.64,Title,,0,0,0,,{\an5\pos(536,874)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&H465AFF&}0%
+Dialogue: 4,0:00:07.63,0:00:08.62,Title,,0,0,0,,{\an5\pos(354,653)\frz0\fs70\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}И гели для душа
+Dialogue: 4,0:00:09.35,0:00:10.39,Title,,0,0,0,,{\an5\pos(354,765)\frz0\fs64\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Поначалу
+Dialogue: 4,0:00:10.48,0:00:12.27,Title,,0,0,0,,{\an5\pos(354,831)\frz0\fs66\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Просто
+Dialogue: 4,0:00:10.92,0:00:12.27,Title,,0,0,0,,{\an5\pos(354,908)\frz0\fs81\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}кажется
+Dialogue: 4,0:00:12.45,0:00:13.63,Title,,0,0,0,,{\an5\pos(354,902)\frz0\fs54\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Начинает сомневаться
+Dialogue: 4,0:00:13.72,0:00:14.71,Title,,0,0,0,,{\an5\pos(354,873)\frz0\fs54\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}в своей адекватности
+Dialogue: 4,0:00:15.39,0:00:16.66,Title,,0,0,0,,{\an5\pos(354,808)\frz0\fs71\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}С головой
+Dialogue: 4,0:00:15.87,0:00:16.66,Title,,0,0,0,,{\an5\pos(354,895)\frz0\fs74\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}всё в порядке
+Dialogue: 4,0:00:16.74,0:00:18.39,Title,,0,0,0,,{\an5\pos(354,868)\frz0\fs62\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}А вот к бабушке…
+Dialogue: 4,0:00:17.70,0:00:18.42,Title,,0,0,0,,{\an5\pos(354,934)\frz0\fs81\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}есть вопросы
+Dialogue: 4,0:00:18.60,0:00:19.96,Title,,0,0,0,,{\an5\pos(354,658)\frz0\fs66\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Ищете квартиру
+Dialogue: 4,0:00:19.04,0:00:19.96,Title,,0,0,0,,{\an5\pos(354,735)\frz0\fs80\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}в Минске?
+Dialogue: 4,0:00:20.23,0:00:21.92,Title,,0,0,0,,{\an5\pos(354,823)\frz0\fs72\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Наш бот
+Dialogue: 4,0:00:22.58,0:00:24.31,Title,,0,0,0,,{\an5\pos(354,747)\frz0\fs83\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Шампунь
+Dialogue: 4,0:00:23.47,0:00:24.31,Title,,0,0,0,,{\an5\pos(354,839)\frz0\fs84\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}с собой
+Dialogue: 4,0:00:24.40,0:00:25.18,Title,,0,0,0,,{\an5\pos(354,813)\frz0\fs75\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}на работу
+Dialogue: 4,0:00:25.82,0:00:27.21,Title,,0,0,0,,{\an5\pos(354,568)\frz0\fs57\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Пока она на работе
+Dialogue: 4,0:00:27.38,0:00:28.45,Title,,0,0,0,,{\an5\pos(354,786)\frz0\fs58\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Хозяйка приезжает
+Dialogue: 4,0:00:28.95,0:00:30.49,Title,,0,0,0,,{\an5\pos(354,893)\frz-4\fs100\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Помыться
+Dialogue: 4,0:00:30.72,0:00:31.81,Title,,0,0,0,,{\an5\pos(354,892)\frz0\fs77\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Если бы не…
+Dialogue: 4,0:00:32.10,0:00:33.69,Title,,0,0,0,,{\an5\pos(354,846)\frz0\fs72\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Задержалась
+Dialogue: 4,0:00:32.68,0:00:33.69,Title,,0,0,0,,{\an5\pos(354,925)\frz0\fs78\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}на огороде
+Dialogue: 4,0:00:34.54,0:00:35.76,Title,,0,0,0,,{\an5\pos(354,769)\frz0\fs74\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Посреди
+Dialogue: 4,0:00:35.03,0:00:35.76,Title,,0,0,0,,{\an5\pos(354,863)\frz0\fs104\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}ночи
+Dialogue: 4,0:00:36.31,0:00:37.92,Title,,0,0,0,,{\an5\pos(354,736)\frz0\fs70\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}Решила
+Dialogue: 4,0:00:37.23,0:00:37.99,Title,,0,0,0,,{\an5\pos(354,818)\frz0\fs85\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}съехать
+Dialogue: 4,0:00:38.54,0:00:39.95,Title,,0,0,0,,{\an5\pos(354,842)\frz0\fs78\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}А бабушка
+Dialogue: 4,0:00:39.02,0:00:39.95,Title,,0,0,0,,{\an5\pos(354,929)\frz0\fs88\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,75,\fscx107\fscy107)\t(75,145,\fscx100\fscy100)}обиделась
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 485 584 l 517 584 517 592 485 592{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 485 656 l 498 663 494 670 481 662{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 434 709 l 442 722 435 726 428 713{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 364 713 l 364 745 356 745 356 713{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 292 713 l 285 726 278 722 286 709{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 239 662 l 226 670 222 663 235 656{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 235 592 l 203 592 203 584 235 584{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 235 520 l 222 513 226 506 239 514{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 286 467 l 278 454 285 450 292 463{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 356 463 l 356 431 364 431 364 463{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 428 463 l 435 450 442 454 434 467{\p0}
+Dialogue: 2,0:00:30.60,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 481 514 l 494 506 498 513 485 520{\p0}
+Dialogue: 2,0:00:30.60,0:00:30.64,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 366 594 l 274 594 274 582 366 582{\p0}
+Dialogue: 2,0:00:30.60,0:00:30.64,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 356 594 l 356 473 364 473 364 594{\p0}
+Dialogue: 2,0:00:30.64,0:00:30.68,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 365 595 l 274 585 275 573 367 583{\p0}
+Dialogue: 2,0:00:30.64,0:00:30.68,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 353 586 l 467 546 470 554 356 594{\p0}
+Dialogue: 2,0:00:30.68,0:00:30.72,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 365 595 l 275 577 277 565 367 583{\p0}
+Dialogue: 2,0:00:30.68,0:00:30.72,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 359 581 l 438 672 432 678 353 586{\p0}
+Dialogue: 2,0:00:30.72,0:00:30.76,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 364 595 l 276 568 280 557 367 584{\p0}
+Dialogue: 2,0:00:30.72,0:00:30.76,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 366 584 l 315 694 307 690 359 581{\p0}
+Dialogue: 2,0:00:30.76,0:00:30.80,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 363 596 l 278 561 283 550 368 585{\p0}
+Dialogue: 2,0:00:30.76,0:00:30.80,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 366 592 l 245 594 245 586 366 584{\p0}
+Dialogue: 2,0:00:30.80,0:00:30.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 363 596 l 281 554 286 543 368 585{\p0}
+Dialogue: 2,0:00:30.80,0:00:30.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 360 595 l 299 490 306 486 366 591{\p0}
+Dialogue: 2,0:00:30.84,0:00:30.88,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 362 596 l 284 547 291 537 368 586{\p0}
+Dialogue: 2,0:00:30.84,0:00:30.88,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 354 591 l 412 485 419 489 361 595{\p0}
+Dialogue: 2,0:00:30.88,0:00:30.92,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 361 596 l 288 541 295 531 368 587{\p0}
+Dialogue: 2,0:00:30.88,0:00:30.92,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 354 585 l 474 574 475 582 354 592{\p0}
+Dialogue: 2,0:00:30.92,0:00:30.96,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 361 596 l 292 535 300 526 368 587{\p0}
+Dialogue: 2,0:00:30.92,0:00:30.96,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 359 581 l 438 672 432 678 353 586{\p0}
+Dialogue: 2,0:00:30.96,0:00:31.00,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 360 596 l 296 530 304 522 368 588{\p0}
+Dialogue: 2,0:00:30.96,0:00:31.00,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 365 583 l 342 702 335 700 357 581{\p0}
+Dialogue: 2,0:00:31.00,0:00:31.04,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 359 596 l 300 526 309 518 368 589{\p0}
+Dialogue: 2,0:00:31.00,0:00:31.04,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 367 588 l 262 649 258 642 363 582{\p0}
+Dialogue: 2,0:00:31.04,0:00:31.08,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 359 596 l 304 522 314 515 368 589{\p0}
+Dialogue: 2,0:00:31.04,0:00:31.08,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 365 594 l 249 559 251 551 367 586{\p0}
+Dialogue: 2,0:00:31.08,0:00:31.12,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 358 596 l 309 519 319 512 368 590{\p0}
+Dialogue: 2,0:00:31.08,0:00:31.12,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 359 595 l 301 489 308 485 366 591{\p0}
+Dialogue: 2,0:00:31.12,0:00:31.16,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 358 596 l 313 516 324 510 368 590{\p0}
+Dialogue: 2,0:00:31.12,0:00:31.16,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 355 593 l 382 475 390 477 363 595{\p0}
+Dialogue: 2,0:00:31.16,0:00:31.20,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 357 596 l 317 513 328 508 368 591{\p0}
+Dialogue: 2,0:00:31.16,0:00:31.20,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 353 588 l 449 515 454 522 358 595{\p0}
+Dialogue: 2,0:00:31.20,0:00:31.24,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 357 596 l 322 511 333 506 368 591{\p0}
+Dialogue: 2,0:00:31.20,0:00:31.24,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 354 584 l 475 584 475 592 354 592{\p0}
+Dialogue: 2,0:00:31.24,0:00:31.28,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 356 596 l 325 509 337 505 368 592{\p0}
+Dialogue: 2,0:00:31.24,0:00:31.28,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 357 581 l 457 650 452 657 353 588{\p0}
+Dialogue: 2,0:00:31.28,0:00:31.32,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 356 595 l 329 507 341 504 367 592{\p0}
+Dialogue: 2,0:00:31.28,0:00:31.32,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 361 581 l 408 692 401 696 354 584{\p0}
+Dialogue: 2,0:00:31.32,0:00:31.36,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 356 595 l 333 506 344 503 367 592{\p0}
+Dialogue: 2,0:00:31.32,0:00:31.36,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 365 583 l 350 703 342 702 357 582{\p0}
+Dialogue: 2,0:00:31.36,0:00:31.40,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 355 595 l 336 505 348 503 367 593{\p0}
+Dialogue: 2,0:00:31.36,0:00:31.40,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 367 585 l 298 685 291 680 360 581{\p0}
+Dialogue: 2,0:00:31.40,0:00:31.44,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 355 595 l 339 504 351 502 367 593{\p0}
+Dialogue: 2,0:00:31.40,0:00:31.44,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 367 588 l 262 649 258 642 363 582{\p0}
+Dialogue: 2,0:00:31.44,0:00:31.48,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 355 595 l 342 504 354 502 367 593{\p0}
+Dialogue: 2,0:00:31.44,0:00:31.48,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 366 591 l 246 606 245 598 365 583{\p0}
+Dialogue: 2,0:00:31.48,0:00:31.52,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 355 595 l 344 503 356 502 367 593{\p0}
+Dialogue: 2,0:00:31.48,0:00:31.52,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 365 593 l 247 566 249 558 367 585{\p0}
+Dialogue: 2,0:00:31.52,0:00:31.56,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 355 594 l 347 503 359 502 366 593{\p0}
+Dialogue: 2,0:00:31.52,0:00:31.56,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 363 595 l 260 532 264 525 367 588{\p0}
+Dialogue: 2,0:00:31.56,0:00:31.60,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 354 594 l 349 503 361 502 366 594{\p0}
+Dialogue: 2,0:00:31.56,0:00:31.60,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 361 595 l 278 507 284 501 367 590{\p0}
+Dialogue: 2,0:00:31.60,0:00:31.64,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 354 594 l 350 502 362 502 366 594{\p0}
+Dialogue: 2,0:00:31.60,0:00:31.64,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 360 595 l 299 490 306 486 366 591{\p0}
+Dialogue: 2,0:00:31.64,0:00:31.68,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 354 594 l 352 502 364 502 366 594{\p0}
+Dialogue: 2,0:00:31.64,0:00:31.68,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 358 595 l 318 481 326 478 366 592{\p0}
+Dialogue: 2,0:00:31.68,0:00:31.72,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 354 594 l 353 502 365 502 366 594{\p0}
+Dialogue: 2,0:00:31.68,0:00:31.72,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 357 595 l 335 476 342 474 365 593{\p0}
+Dialogue: 2,0:00:31.72,0:00:31.76,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 354 594 l 353 502 365 502 366 594{\p0}
+Dialogue: 2,0:00:31.72,0:00:31.76,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 357 594 l 346 474 354 473 364 594{\p0}
+Dialogue: 2,0:00:31.76,0:00:31.80,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 354 594 l 354 502 366 502 366 594{\p0}
+Dialogue: 2,0:00:31.76,0:00:31.80,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 356 594 l 354 473 362 473 364 594{\p0}
+Dialogue: 2,0:00:31.80,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\3a&H00&}m 354 594 l 354 502 366 502 366 594{\p0}
+Dialogue: 2,0:00:31.80,0:00:31.84,Title,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H96FF7C&\3c&H96FF7C&\3a&H00&}m 356 594 l 356 473 364 473 364 594{\p0}
+Dialogue: 1,0:00:17.91,0:00:17.93,Title,,0,0,0,,{\an7\pos(153,982)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 50 0 50 6 0 6{\p0}
+Dialogue: 1,0:00:17.93,0:00:17.96,Title,,0,0,0,,{\an7\pos(153,982)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 101 0 101 6 0 6{\p0}
+Dialogue: 1,0:00:17.96,0:00:17.98,Title,,0,0,0,,{\an7\pos(153,982)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 151 0 151 6 0 6{\p0}
+Dialogue: 1,0:00:17.98,0:00:18.01,Title,,0,0,0,,{\an7\pos(153,982)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 202 0 202 6 0 6{\p0}
+Dialogue: 1,0:00:18.01,0:00:18.04,Title,,0,0,0,,{\an7\pos(153,982)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 252 0 252 6 0 6{\p0}
+Dialogue: 1,0:00:18.04,0:00:18.06,Title,,0,0,0,,{\an7\pos(153,982)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 302 0 302 6 0 6{\p0}
+Dialogue: 1,0:00:18.06,0:00:18.09,Title,,0,0,0,,{\an7\pos(153,982)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 353 0 353 6 0 6{\p0}
+Dialogue: 1,0:00:18.09,0:00:18.42,Title,,0,0,0,,{\an7\pos(153,982)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 403 0 403 6 0 6{\p0}
+Dialogue: 1,0:00:23.68,0:00:23.70,Title,,0,0,0,,{\an7\pos(197,895)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 40 0 40 6 0 6{\p0}
+Dialogue: 1,0:00:23.70,0:00:23.73,Title,,0,0,0,,{\an7\pos(197,895)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 79 0 79 6 0 6{\p0}
+Dialogue: 1,0:00:23.73,0:00:23.75,Title,,0,0,0,,{\an7\pos(197,895)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 119 0 119 6 0 6{\p0}
+Dialogue: 1,0:00:23.75,0:00:23.78,Title,,0,0,0,,{\an7\pos(197,895)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 159 0 159 6 0 6{\p0}
+Dialogue: 1,0:00:23.78,0:00:23.80,Title,,0,0,0,,{\an7\pos(197,895)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 198 0 198 6 0 6{\p0}
+Dialogue: 1,0:00:23.80,0:00:23.83,Title,,0,0,0,,{\an7\pos(197,895)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 238 0 238 6 0 6{\p0}
+Dialogue: 1,0:00:23.83,0:00:23.86,Title,,0,0,0,,{\an7\pos(197,895)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 277 0 277 6 0 6{\p0}
+Dialogue: 1,0:00:23.86,0:00:24.28,Title,,0,0,0,,{\an7\pos(197,895)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 317 0 317 6 0 6{\p0}
+Dialogue: 1,0:00:25.78,0:00:27.27,Title,,0,0,0,,{\an7\pos(0,637)\bord0\shad0\1a&H00&\1c&HFFFFFF&\p1}m 0 0 l 720 0 720 6 0 6{\p0}

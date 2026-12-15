@@ -1,0 +1,45 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Etude Noire,116,&H00FFFFFF,&HFFFFFF,&H88111315,&H60080910,-1,0,0,0,100,100,0,0,1,3,5,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.44,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Мужика
+Dialogue: 0,0:00:00.18,0:00:01.44,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}выгоняет жена
+Dialogue: 0,0:00:01.44,0:00:03.20,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}И он едет
+Dialogue: 0,0:00:01.62,0:00:03.20,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}ночевать
+Dialogue: 0,0:00:03.20,0:00:04.56,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Во вторую
+Dialogue: 0,0:00:03.38,0:00:04.56,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}квартиру
+Dialogue: 0,0:00:04.56,0:00:06.02,Title,,0,0,0,,{\an5\fs120\move(540,1042,540,1010,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Есть нюанс…
+Dialogue: 0,0:00:06.04,0:00:07.00,Title,,0,0,0,,{\an5\fs153\move(540,1042,540,1010,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}Он её сдаёт
+Dialogue: 0,0:00:07.00,0:00:08.76,Title,,0,0,0,,{\an5\fs114\move(540,1432,540,1400,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}В комментариях
+Dialogue: 0,0:00:08.76,0:00:10.08,Title,,0,0,0,,{\an5\fs114\move(540,1062,540,1030,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}К нему домой
+Dialogue: 0,0:00:10.08,0:00:12.28,Title,,0,0,0,,{\an5\fs114\move(540,1371,540,1339,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Пьяный
+Dialogue: 0,0:00:10.26,0:00:12.28,Title,,0,0,0,,{\an5\fs117\move(540,1497,540,1465,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}собственник
+Dialogue: 0,0:00:12.28,0:00:14.04,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Пусти
+Dialogue: 0,0:00:12.46,0:00:14.04,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}переночевать
+Dialogue: 0,0:00:14.04,0:00:15.80,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}С женой
+Dialogue: 0,0:00:14.22,0:00:15.80,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}поругались
+Dialogue: 0,0:00:15.80,0:00:17.36,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Квартира-то
+Dialogue: 0,0:00:15.98,0:00:17.36,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}моя
+Dialogue: 0,0:00:17.36,0:00:19.40,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Ищешь квартиру
+Dialogue: 0,0:00:17.54,0:00:19.40,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}в Минске?
+Dialogue: 0,0:00:19.40,0:00:21.40,Title,,0,0,0,,{\an5\fs114\move(540,1372,540,1340,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Бот в Telegram
+Dialogue: 0,0:00:21.40,0:00:23.44,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}А брак
+Dialogue: 0,0:00:21.58,0:00:23.44,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}крепкий?
+Dialogue: 0,0:00:23.44,0:00:24.96,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Уточните
+Dialogue: 0,0:00:23.62,0:00:24.96,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}заранее
+Dialogue: 0,0:00:24.96,0:00:26.52,Title,,0,0,0,,{\an5\fs114\move(540,1062,540,1030,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}А тем временем…
+Dialogue: 0,0:00:26.52,0:00:28.92,Title,,0,0,0,,{\an5\fs114\move(540,1371,540,1339,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Пожалел.
+Dialogue: 0,0:00:28.07,0:00:28.92,Title,,0,0,0,,{\an5\fs117\move(540,1497,540,1465,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}Пустил.
+Dialogue: 0,0:00:28.92,0:00:30.04,Title,,0,0,0,,{\an5\fs114\move(540,1062,540,1030,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Накормил
+Dialogue: 0,0:00:30.04,0:00:32.80,Title,,0,0,0,,{\an5\fs166\move(540,1371,540,1339,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}03:00
+Dialogue: 0,0:00:30.22,0:00:32.80,Title,,0,0,0,,{\an5\fs93\move(540,1527,540,1495,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}Всё ещё слушает
+Dialogue: 0,0:00:32.80,0:00:35.56,Title,,0,0,0,,{\an5\fs114\move(540,1001,540,969,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}Наутро
+Dialogue: 0,0:00:32.98,0:00:35.56,Title,,0,0,0,,{\an5\fs117\move(540,1127,540,1095,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}извинился
+Dialogue: 0,0:00:35.56,0:00:38.68,Title,,0,0,0,,{\an5\fs325\move(540,962,540,930,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)}−50 $
+Dialogue: 0,0:00:36.04,0:00:38.68,Title,,0,0,0,,{\an5\fs82\move(540,1182,540,1150,0,210)\fad(120,65)\blur0.6\fscx94\fscy94\t(0,210,\fscx100\fscy100)\1c&H86CAFF&}со следующей аренды

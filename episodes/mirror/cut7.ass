@@ -1,0 +1,64 @@
+[Script Info]
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Etude Noire,72,&H00FFFFFF,&HFFFFFF,&H90101218,&H70070710,-1,0,0,0,100,100,0,0,1,2,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 4,0:00:00.00,0:00:01.34,Title,,0,0,0,,{\an5\pos(354,821)\frz0\fs63\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Девушка решила
+Dialogue: 4,0:00:00.49,0:00:01.34,Title,,0,0,0,,{\an5\pos(354,906)\frz0\fs93\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}разобраться
+Dialogue: 4,0:00:01.36,0:00:02.98,Title,,0,0,0,,{\an5\pos(354,809)\frz0\fs64\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Почему в ванной
+Dialogue: 4,0:00:02.18,0:00:02.98,Title,,0,0,0,,{\an5\pos(354,894)\frz0\fs85\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFE29D&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}так холодно?
+Dialogue: 4,0:00:03.01,0:00:04.12,Title,,0,0,0,,{\an5\pos(354,845)\frz0\fs78\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}И случайно…
+Dialogue: 4,0:00:04.12,0:00:05.74,Title,,0,0,0,,{\an5\pos(354,773)\frz0\fs59\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Площадь квартиры
+Dialogue: 4,0:00:04.98,0:00:05.74,Title,,0,0,0,,{\an5\pos(354,905)\frz-5\fs148\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}×2
+Dialogue: 4,0:00:05.83,0:00:07.59,Title,,0,0,0,,{\an5\pos(354,824)\frz0\fs74\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Саманта
+Dialogue: 4,0:00:06.49,0:00:07.59,Title,,0,0,0,,{\an5\pos(354,909)\frz0\fs85\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}из Нью-Йорка
+Dialogue: 4,0:00:07.69,0:00:09.71,Title,,0,0,0,,{\an5\pos(354,822)\frz0\fs57\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}В ванной постоянно
+Dialogue: 4,0:00:08.54,0:00:09.71,Title,,0,0,0,,{\an5\pos(354,900)\frz0\fs68\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}откуда-то дует
+Dialogue: 4,0:00:09.84,0:00:11.34,Title,,0,0,0,,{\an5\pos(354,863)\frz0\fs60\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Окон в помещении
+Dialogue: 4,0:00:11.35,0:00:12.43,Title,,0,0,0,,{\an5\pos(354,854)\frz-3\fs90\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Вообще нет
+Dialogue: 4,0:00:12.55,0:00:13.89,Title,,0,0,0,,{\an5\pos(354,860)\frz0\fs60\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Немного поискав…
+Dialogue: 4,0:00:13.92,0:00:15.58,Title,,0,0,0,,{\an5\pos(354,824)\frz0\fs74\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Дует…
+Dialogue: 4,0:00:14.78,0:00:15.58,Title,,0,0,0,,{\an5\pos(354,909)\frz0\fs93\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}из зеркала
+Dialogue: 4,0:00:15.62,0:00:16.47,Title,,0,0,0,,{\an5\pos(354,859)\frz0\fs76\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Снимает его
+Dialogue: 4,0:00:16.49,0:00:18.04,Title,,0,0,0,,{\an5\pos(354,815)\frz0\fs66\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Огромная дыра
+Dialogue: 4,0:00:17.21,0:00:18.04,Title,,0,0,0,,{\an5\pos(354,900)\frz0\fs93\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}в стене
+Dialogue: 4,0:00:18.34,0:00:20.13,Title,,0,0,0,,{\an5\pos(354,874)\frz0\fs54\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Какое-то помещение
+Dialogue: 4,0:00:20.20,0:00:21.58,Title,,0,0,0,,{\an5\pos(354,818)\frz0\fs69\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Тоже в поисках
+Dialogue: 4,0:00:21.60,0:00:23.13,Title,,0,0,0,,{\an5\pos(354,715)\frz0\fs74\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Жилплощади
+Dialogue: 4,0:00:22.57,0:00:23.13,Title,,0,0,0,,{\an5\pos(354,800)\frz0\fs93\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}в Минске?
+Dialogue: 4,0:00:23.36,0:00:24.92,Title,,0,0,0,,{\an5\pos(354,834)\frz0\fs76\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Наш бот
+Dialogue: 4,0:00:25.04,0:00:26.16,Title,,0,0,0,,{\an5\pos(354,855)\frz0\fs60\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Так вот, Саманта…
+Dialogue: 4,0:00:26.17,0:00:27.81,Title,,0,0,0,,{\an5\pos(354,811)\frz0\fs51\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Никогда не смотрела
+Dialogue: 4,0:00:26.95,0:00:27.81,Title,,0,0,0,,{\an5\pos(354,896)\frz0\fs73\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}фильмов ужасов
+Dialogue: 4,0:00:28.03,0:00:28.72,Title,,0,0,0,,{\an5\pos(354,965)\frz0\fs71\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}+ Молоток
+Dialogue: 4,0:00:28.74,0:00:29.48,Title,,0,0,0,,{\an5\pos(354,930)\frz0\fs74\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}+ Фонарик
+Dialogue: 4,0:00:29.61,0:00:31.36,Title,,0,0,0,,{\an5\pos(354,813)\frz0\fs64\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}И благополучно
+Dialogue: 4,0:00:30.45,0:00:31.36,Title,,0,0,0,,{\an5\pos(354,898)\frz0\fs68\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}залезает внутрь
+Dialogue: 4,0:00:31.45,0:00:32.67,Title,,0,0,0,,{\an5\pos(354,856)\frz0\fs68\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Целая квартира
+Dialogue: 4,0:00:32.68,0:00:33.71,Title,,0,0,0,,{\an5\pos(354,852)\frz0\fs93\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}3 спальни
+Dialogue: 4,0:00:33.72,0:00:34.74,Title,,0,0,0,,{\an5\pos(354,859)\frz0\fs52\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Строительный мусор
+Dialogue: 4,0:00:34.76,0:00:35.92,Title,,0,0,0,,{\an5\pos(354,862)\frz0\fs50\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}И самое интересное…
+Dialogue: 4,0:00:36.32,0:00:37.91,Title,,0,0,0,,{\an5\pos(354,861)\frz0\fs78\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Бутылка воды
+Dialogue: 4,0:00:38.02,0:00:40.45,Title,,0,0,0,,{\an5\pos(354,807)\frz0\fs61\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Никаких соседей
+Dialogue: 4,0:00:38.81,0:00:40.45,Title,,0,0,0,,{\an5\pos(354,892)\frz0\fs78\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}не обнаружила
+Dialogue: 4,0:00:40.52,0:00:42.38,Title,,0,0,0,,{\an5\pos(354,811)\frz0\fs51\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}А причину сквозняка
+Dialogue: 4,0:00:41.69,0:00:42.38,Title,,0,0,0,,{\an5\pos(354,896)\frz0\fs73\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}всё-таки нашла
+Dialogue: 4,0:00:42.49,0:00:43.78,Title,,0,0,0,,{\an5\pos(354,846)\frz0\fs51\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}В соседней квартире
+Dialogue: 4,0:00:43.79,0:00:45.54,Title,,0,0,0,,{\an5\pos(354,801)\frz0\fs65\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Забыли закрыть
+Dialogue: 4,0:00:44.87,0:00:45.54,Title,,0,0,0,,{\an5\pos(354,886)\frz0\fs93\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}окна
+Dialogue: 3,0:00:44.53,0:00:45.54,Title,,0,0,0,,{\an5\move(452,428,452,466,0,170)\frz-40\fad(60,80)\bord3\shad3\1c&H5ADFFF&\p1}m 0 0 l 16 0 16 89 43 64 54 76 8 120 -38 76 -27 64 0 89{\p0}
+Dialogue: 4,0:00:11.63,0:00:12.43,Title,,0,0,0,,{\an5\pos(470,370)\frz-10\fs91\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}???
+Dialogue: 4,0:00:25.21,0:00:26.61,Title,,0,0,0,,{\an5\pos(354,344)\frz5\fs54\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Я бы уже съехал
+Dialogue: 1,0:00:29.64,0:00:31.36,Title,,0,0,0,,{\an7\pos(124,259)\bord0\shad0\1a&H18&\1c&H171516&\p1}m 0 0 l 458 0 458 146 0 146{\p0}
+Dialogue: 4,0:00:29.65,0:00:31.36,Title,,0,0,0,,{\an5\pos(354,301)\frz0\fs47\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Залезть внутрь?
+Dialogue: 4,0:00:29.71,0:00:30.22,Title,,0,0,0,,{\an5\pos(461,365)\frz0\fs48\bord4\shad4\3c&H100E12&\3a&H12&\1c&H5ADFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Нет
+Dialogue: 4,0:00:29.71,0:00:30.22,Title,,0,0,0,,{\an5\pos(249,365)\frz0\fs48\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Да
+Dialogue: 1,0:00:29.71,0:00:30.22,Title,,0,0,0,,{\an7\pos(412,396)\bord0\shad0\1a&H00&\1c&H5ADFFF&\p1}m 0 0 l 98 0 98 5 0 5{\p0}
+Dialogue: 4,0:00:30.22,0:00:31.36,Title,,0,0,0,,{\an5\pos(461,365)\frz0\fs48\bord4\shad4\3c&H100E12&\3a&H12&\1c&HFFFFFF&}Нет
+Dialogue: 4,0:00:30.22,0:00:31.36,Title,,0,0,0,,{\an5\pos(249,365)\frz0\fs56\bord4\shad4\3c&H100E12&\3a&H12&\1c&H96FF7C&\fscx78\fscy78\t(0,52,\fscx107\fscy107)\t(52,108,\fscx100\fscy100)}Да
+Dialogue: 1,0:00:30.22,0:00:31.36,Title,,0,0,0,,{\an7\pos(202,396)\bord0\shad0\1a&H00&\1c&H96FF7C&\p1}m 0 0 l 94 0 94 5 0 5{\p0}

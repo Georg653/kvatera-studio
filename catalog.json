@@ -1,0 +1,515 @@
+[
+  {
+    "name": "assets/brand/logo.png",
+    "tag": "Бренд",
+    "title": "Кватэра · логотип",
+    "url": "",
+    "note": "Материал владельца",
+    "poster": "assets/brand/logo.png",
+    "duration": ""
+  },
+  {
+    "name": "assets/photo/minsk.jpg",
+    "tag": "Фото",
+    "title": "Минск · проспект вечером",
+    "url": "https://www.nomadicnotes.com/visiting-minsk/",
+    "note": "Проверить права",
+    "poster": "assets/photo/minsk.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/video/clip18296.mp4",
+    "tag": "Перебивка",
+    "title": "Пересчёт наличных",
+    "url": "https://mixkit.co/free-stock-video/man-counting-a-wad-of-bills-seen-very-closely-18296/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip18296.mp4.jpg",
+    "duration": "3.1 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip254.mp4",
+    "tag": "Перебивка",
+    "title": "Многоквартирный дом",
+    "url": "https://mixkit.co/free-stock-video/clouds-behind-an-apartment-building-254/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip254.mp4.jpg",
+    "duration": "1.4 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip3110.mp4",
+    "tag": "Перебивка",
+    "title": "Гостиная с диваном",
+    "url": "https://mixkit.co/free-stock-video/minimalist-room-with-gray-sofa-3110/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip3110.mp4.jpg",
+    "duration": "2.4 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip31414.mp4",
+    "tag": "Перебивка",
+    "title": "Сон",
+    "url": "https://mixkit.co/free-stock-video/man-lying-down-moving-a-lot-because-of-not-being-31414/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip31414.mp4.jpg",
+    "duration": "1.8 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip34562.mp4",
+    "tag": "Перебивка",
+    "title": "Ночная дорога",
+    "url": "https://mixkit.co/free-stock-video/two-avenues-with-many-cars-traveling-at-night-34562/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip34562.mp4.jpg",
+    "duration": "1.8 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip3806.mp4",
+    "tag": "Перебивка",
+    "title": "Готовка",
+    "url": "https://mixkit.co/free-stock-video/cooking-meat-balls-in-sauce-3806/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip3806.mp4.jpg",
+    "duration": "1.1 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip40601.mp4",
+    "tag": "Перебивка",
+    "title": "Пара",
+    "url": "https://mixkit.co/free-stock-video/happy-newlyweds-posing-40601/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip40601.mp4.jpg",
+    "duration": "1.5 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip40640.mp4",
+    "tag": "Перебивка",
+    "title": "Прогулка вечером",
+    "url": "https://mixkit.co/free-stock-video/walking-a-big-city-walker-at-night-40640/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip40640.mp4.jpg",
+    "duration": "1.6 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip42897.mp4",
+    "tag": "Перебивка",
+    "title": "Будильник",
+    "url": "https://mixkit.co/free-stock-video/woman-turning-off-her-alarm-clock-42897/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip42897.mp4.jpg",
+    "duration": "2.8 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip4504.mp4",
+    "tag": "Перебивка",
+    "title": "Ссора",
+    "url": "https://mixkit.co/free-stock-video/an-upset-couple-arguing-4504/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip4504.mp4.jpg",
+    "duration": "1.4 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip4701.mp4",
+    "tag": "Перебивка",
+    "title": "Разговор по телефону",
+    "url": "https://mixkit.co/free-stock-video/worried-and-sad-man-with-his-head-down-4701/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip4701.mp4.jpg",
+    "duration": "1.7 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip4915.mp4",
+    "tag": "Перебивка",
+    "title": "Телефон в руках",
+    "url": "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip4915.mp4.jpg",
+    "duration": "2.0 с · 540×960"
+  },
+  {
+    "name": "assets/video/clip5218.mp4",
+    "tag": "Перебивка",
+    "title": "Кольцо",
+    "url": "https://mixkit.co/free-stock-video/engagement-jewelry-5218/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/clip5218.mp4.jpg",
+    "duration": "2.0 с · 540×960"
+  },
+  {
+    "name": "assets/video/clipcat.mp4",
+    "tag": "Перебивка",
+    "title": "Кот открывает дверь",
+    "url": "https://commons.wikimedia.org/wiki/File%3ACat_opening_door.webm",
+    "note": "Проверить права",
+    "poster": "thumbs/clipcat.mp4.jpg",
+    "duration": "2.4 с · 540×960"
+  },
+  {
+    "name": "assets/video/4939.mp4",
+    "tag": "Видео",
+    "title": "Печатает на ноутбуке",
+    "url": "https://mixkit.co/free-stock-video/hands-of-a-woman-typing-on-a-laptop-4939/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/4939.mp4.jpg",
+    "duration": "10.2 с · 720×1280"
+  },
+  {
+    "name": "assets/video/10344.mp4",
+    "tag": "Видео",
+    "title": "Стиральная машина",
+    "url": "https://mixkit.co/free-stock-video/inside-of-a-washing-machine-while-filling-with-water-10344/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/10344.mp4.jpg",
+    "duration": "18.0 с · 720×1280"
+  },
+  {
+    "name": "assets/video/10345.mp4",
+    "tag": "Видео",
+    "title": "Кран крупно",
+    "url": "https://mixkit.co/free-stock-video/old-tap-with-tartar-seen-in-detail-from-below-10345/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/10345.mp4.jpg",
+    "duration": "11.0 с · 720×1280"
+  },
+  {
+    "name": "assets/video/25570.mp4",
+    "tag": "Видео",
+    "title": "Расчёска и зеркало",
+    "url": "https://mixkit.co/free-stock-video/young-girl-with-glasses-combing-hair-25570/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/25570.mp4.jpg",
+    "duration": "14.0 с · 720×1280"
+  },
+  {
+    "name": "assets/video/40747.mp4",
+    "tag": "Видео",
+    "title": "Город ночью из машины",
+    "url": "https://mixkit.co/free-stock-video/night-tour-through-the-streets-of-a-big-city-40747/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/40747.mp4.jpg",
+    "duration": "10.2 с · 720×1280"
+  },
+  {
+    "name": "assets/video/42135.mp4",
+    "tag": "Видео",
+    "title": "Переезд и коробки",
+    "url": "https://mixkit.co/free-stock-video/young-woman-pouring-packing-filler-into-a-box-42135/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/42135.mp4.jpg",
+    "duration": "8.0 с · 720×1280"
+  },
+  {
+    "name": "assets/video/43270.mp4",
+    "tag": "Видео",
+    "title": "Девушка листает телефон",
+    "url": "https://mixkit.co/free-stock-video/woman-typing-on-her-cell-phone-43270/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/43270.mp4.jpg",
+    "duration": "7.6 с · 720×1280"
+  },
+  {
+    "name": "assets/video/51404.mp4",
+    "tag": "Видео",
+    "title": "Тревога дома ночью",
+    "url": "https://mixkit.co/free-stock-video/a-worried-woman-walking-through-her-livingroom-apartment-at-night-51404/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/51404.mp4.jpg",
+    "duration": "14.1 с · 720×1280"
+  },
+  {
+    "name": "assets/video/51406.mp4",
+    "tag": "Видео",
+    "title": "Бессонница",
+    "url": "https://mixkit.co/free-stock-video/woman-with-insomnia-lying-down-at-night-using-her-laptop-51406/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/51406.mp4.jpg",
+    "duration": "14.8 с · 720×1280"
+  },
+  {
+    "name": "assets/video/101074.mp4",
+    "tag": "Видео",
+    "title": "У зеркала со щёткой",
+    "url": "https://mixkit.co/free-stock-video/woman-singing-in-front-of-the-mirror-101074/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/101074.mp4.jpg",
+    "duration": "9.9 с · 720×1280"
+  },
+  {
+    "name": "assets/video/101541.mp4",
+    "tag": "Видео",
+    "title": "За рабочим столом",
+    "url": "https://mixkit.co/free-stock-video/indian-woman-working-at-desk-101541/#video",
+    "note": "Проверить права",
+    "poster": "thumbs/101541.mp4.jpg",
+    "duration": "13.7 с · 720×1280"
+  },
+  {
+    "name": "assets/sfx/192.mp3",
+    "tag": "Звук",
+    "title": "Шкаф · Mixkit 192",
+    "url": "",
+    "note": "Проверить права",
+    "poster": "assets/sfx/192.mp3",
+    "duration": "0.6 с"
+  },
+  {
+    "name": "assets/sfx/196.mp3",
+    "tag": "Звук",
+    "title": "Дверь · Mixkit 196",
+    "url": "",
+    "note": "Проверить права",
+    "poster": "assets/sfx/196.mp3",
+    "duration": "0.5 с"
+  },
+  {
+    "name": "assets/sfx/1386.mp3",
+    "tag": "Звук",
+    "title": "Набор текста · Mixkit 1386",
+    "url": "",
+    "note": "Проверить права",
+    "poster": "assets/sfx/1386.mp3",
+    "duration": "26.3 с"
+  },
+  {
+    "name": "assets/sfx/1558.mp3",
+    "tag": "Звук",
+    "title": "Ключи · Mixkit 1558",
+    "url": "",
+    "note": "Проверить права",
+    "poster": "assets/sfx/1558.mp3",
+    "duration": "1.2 с"
+  },
+  {
+    "name": "assets/sfx/2842.mp3",
+    "tag": "Звук",
+    "title": "Замок · Mixkit 2842",
+    "url": "",
+    "note": "Проверить права",
+    "poster": "assets/sfx/2842.mp3",
+    "duration": "2.5 с"
+  },
+  {
+    "name": "assets/memes/02-6woq7y.jpg",
+    "tag": "Мем",
+    "title": "За зеркалом ещё одна дверь",
+    "url": "https://i.imgflip.com/6woq7y.jpg",
+    "note": "Уже в «Зеркале» · не повторять подряд",
+    "poster": "assets/memes/02-6woq7y.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/04-2fm6x.jpg",
+    "tag": "Мем",
+    "title": "Жду ответа от собственника",
+    "url": "https://i.imgflip.com/2fm6x.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/04-2fm6x.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/05-cat-staring-7poe0j.png",
+    "tag": "Мем",
+    "title": "Когда в объявлении «уютная»",
+    "url": "https://i.imgflip.com/7poe0j.png",
+    "note": "Уже в «Зеркале» · не повторять подряд",
+    "poster": "assets/memes/05-cat-staring-7poe0j.png",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/06-crying-cat-p0a19.jpg",
+    "tag": "Мем",
+    "title": "Залог тоже за два месяца",
+    "url": "https://i.imgflip.com/p0a19.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/06-crying-cat-p0a19.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/07-confused-math-lady-1c81c1.jpg",
+    "tag": "Мем",
+    "title": "Считаю коммуналку",
+    "url": "https://i.imgflip.com/1c81c1.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/07-confused-math-lady-1c81c1.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/08-disappointed-man-u0pf0.jpg",
+    "tag": "Мем",
+    "title": "Вживую квартира чуть другая",
+    "url": "https://i.imgflip.com/u0pf0.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/08-disappointed-man-u0pf0.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/09-happy-cat-amuvy.jpg",
+    "tag": "Мем",
+    "title": "Можно с котом",
+    "url": "https://i.imgflip.com/amuvy.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/09-happy-cat-amuvy.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/10-suspicious-dog-707bul.png",
+    "tag": "Мем",
+    "title": "Без комиссии. Точно?",
+    "url": "https://i.imgflip.com/707bul.png",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/10-suspicious-dog-707bul.png",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/11-surprised-cat-2hgfw.jpg",
+    "tag": "Мем",
+    "title": "А это у вас кто?",
+    "url": "https://i.imgflip.com/2hgfw.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/11-surprised-cat-2hgfw.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/12-hide-the-pain-harold-gk5el.jpg",
+    "tag": "Мем",
+    "title": "Улыбаюсь при новом тарифе",
+    "url": "https://i.imgflip.com/gk5el.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/12-hide-the-pain-harold-gk5el.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/13-huh-cat-8338y8.jpg",
+    "tag": "Мем",
+    "title": "В смысле без кухни?",
+    "url": "https://i.imgflip.com/8338y8.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/13-huh-cat-8338y8.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/15-cat-typing-ut9dy.jpg",
+    "tag": "Мем",
+    "title": "Пишу через секунду после публикации",
+    "url": "https://i.imgflip.com/ut9dy.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/15-cat-typing-ut9dy.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/16-crying-hamster-cso0v.jpg",
+    "tag": "Мем",
+    "title": "Уже сдали",
+    "url": "https://i.imgflip.com/cso0v.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/16-crying-hamster-cso0v.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/17-guy-looking-at-paper-4ae4ms.png",
+    "tag": "Мем",
+    "title": "Дочитал до мелкого шрифта",
+    "url": "https://i.imgflip.com/4ae4ms.png",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/17-guy-looking-at-paper-4ae4ms.png",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/18-cat-salad-345v97.jpg",
+    "tag": "Мем",
+    "title": "Хозяин и квартирант",
+    "url": "https://i.imgflip.com/345v97.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/18-cat-salad-345v97.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/19-black-guy-thinking-1h7in3.jpg",
+    "tag": "Мем",
+    "title": "Лайфхак с арендой",
+    "url": "https://i.imgflip.com/1h7in3.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/19-black-guy-thinking-1h7in3.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/20-cat-phone-2ztqsn.jpg",
+    "tag": "Мем",
+    "title": "Звонок хозяина ночью",
+    "url": "https://i.imgflip.com/2ztqsn.jpg",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/20-cat-phone-2ztqsn.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/21-cat-laughing-8hdb48.png",
+    "tag": "Мем",
+    "title": "Пять минут до метро",
+    "url": "https://i.imgflip.com/8hdb48.png",
+    "note": "Кандидат · проверить качество и права",
+    "poster": "assets/memes/21-cat-laughing-8hdb48.png",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/23-cold.jpg",
+    "tag": "Мем",
+    "title": "Собака в пледе",
+    "url": "https://i.imgflip.com/z4bxo.jpg",
+    "note": "Уже в «Зеркале» · не повторять подряд",
+    "poster": "assets/memes/23-cold.jpg",
+    "duration": ""
+  },
+  {
+    "name": "assets/memes/24-dog.jpg",
+    "tag": "Мем",
+    "title": "Подозрительная собака",
+    "url": "",
+    "note": "Уже в «Зеркале» · не повторять подряд · источник уточнить",
+    "poster": "assets/memes/24-dog.jpg",
+    "duration": ""
+  },
+  {
+    "name": "episodes/mirror/voice.wav",
+    "tag": "Пример",
+    "title": "Голос до монтажа",
+    "url": "",
+    "note": "Запись владельца",
+    "poster": "episodes/mirror/voice.wav",
+    "duration": "51.8 с"
+  },
+  {
+    "name": "episodes/mirror/abc.mp4",
+    "tag": "Пример",
+    "title": "ABC7 · сквозняк",
+    "url": "https://abc7ny.com/post/new-york-city-apartment-hidden-nyc-tiktok/10392076/",
+    "note": "Уже в «Зеркале» · не повторять подряд",
+    "poster": "thumbs/abc.mp4.jpg",
+    "duration": "47.8 с · 640×360"
+  },
+  {
+    "name": "episodes/mirror/hearst.mp4",
+    "tag": "Пример",
+    "title": "KOCO · снятие зеркала, проход, бутылка",
+    "url": "https://www.koco.com/article/video-new-york-city-renter-finds-hidden-apartment-behind-mirror/35733309",
+    "note": "Уже в «Зеркале» · не повторять подряд",
+    "poster": "thumbs/hearst.mp4.jpg",
+    "duration": "83.7 с · 1280×720"
+  },
+  {
+    "name": "episodes/mirror/77_14.jpg",
+    "tag": "Пример",
+    "title": "Саманта у проёма",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2021/03/05/mulher-descobre-apartamento-misterioso-atras-de-espelho-do-banheiro-veja.htm",
+    "note": "Уже в «Зеркале» · не повторять подряд",
+    "poster": "episodes/mirror/77_14.jpg",
+    "duration": ""
+  },
+  {
+    "name": "episodes/mirror/77_9.jpg",
+    "tag": "Пример",
+    "title": "Окно в финале",
+    "url": "https://www.ad.nl/wonen/vrouw-ontdekt-compleet-appartement-achter-spiegel-van-haar-badkamer~a218b38c/",
+    "note": "Уже в «Зеркале» · не повторять подряд",
+    "poster": "episodes/mirror/77_9.jpg",
+    "duration": ""
+  }
+]

@@ -1,0 +1,15 @@
+node_modules/
+.env*
+.DS_Store
+Thumbs.db
+*.raw
+episodes/mirror/cut7.txt
+episodes/mirror/cut7.wav
+**/tmp/
+**/private/
+*.log
+*.part
+*.cookies
+*.local
+*.key
+*.pem
